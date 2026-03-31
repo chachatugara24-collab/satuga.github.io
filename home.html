@@ -1,0 +1,68 @@
+<html lang="en">
+    <head>
+        <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Digital business Card|IT Specialist</title>
+        <style>
+            body{
+                font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #1e3c72, #2a5298);
+                display: flex; justify-content: center; align-items: center; min-height: 100vh;
+                margin: 0; color: white;
+            }
+            .card {
+                background: rgba(255, 255, 255, 0.1); border-radius: 15px; padding: 30px;
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); text-align: center; width: 350px;
+            }
+            .card h1 {
+                margin: 5px; font-size: 24px; color: #fff;
+            }
+            .card p {
+                margin: 5px; font-size: 16px; color: #ddd; margin-bottom: 25px;
+            }
+            .card a {
+                display: inline-block; margin: 10px; padding: 10px 20px;
+                background: #fff; color: #1e3c72; text-decoration: none; border-radius: 5px;
+                transition: background 0.3s, color 0.3s;
+            }
+            .card a:hover {
+                background: #1e3c72; color: #fff;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>CHACHA TUGARA CHACHA</h1>
+            <p>IT Specialist|Full Stack Developer</p>
+            <a href="mailto:chachatugara@gmail.com">Contact Me</a>
+            <p>>LinkedIn: <a href="https://www.linkedin.com/in/chacha-tugara-chacha-9b8b1a1b3/" target="_blank" style="color: #fff;">linkedin.com/in/chacha-tugara-chacha</a></p>
+            </p>
+            <p>
+                +255763-790702
+            </p>
+            <button style="background-color: #ffffff; color: #0072ff; 
+            border: none; padding: 12px 25px; border-radius: 30px; font-weight: bold; cursor: pointer;
+             margin-top: 20px; transition: 0.3s; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+             " onclick="downloadVCard()" class="contact-btn">
+                <i class="fas fa-user-plus"></i> Save to Contacts
+            </button>
+        </div>
+        <!-- qr code -->
+        <div class="card">
+            <h1>Scan QR Code</h1>
+            <script>
+                var myEmail ="chachatugara24@gmail.com";
+                var subject = "Hello Chacha!";
+                var body = "I would like to connect with you regarding IT opportunities.";
+                var mailtoLink = "mailto:" + myEmail + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+                new QRCode(document.getElementById("card"), {
+                    text: mailtoLink,
+                    width: 150,
+                    height: 150,
+                    colorDark : "#444444",
+                    colorLight : "#bbbbbb",
+                    correctLevel : QRCode.CorrectLevel.H // high error correction level
+                });
+            </script>
+    </body>
+</html>
